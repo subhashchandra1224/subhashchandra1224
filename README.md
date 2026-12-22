@@ -12,7 +12,7 @@ To leverage my solid understanding of AI, databases, and software development to
 ### Education
 * **B.Tech in Artificial Intelligence & Data Science** (2023 – Present)
   * Amrita Vishwa Vidyapeetam, Bengaluru
-  * CGPA: 7.66/10
+  * CGPA: 7.73/10
 
 ### Technical Skills
 * **Programming Languages:** Python (Proficient), Java (Intermediate), JavaScript, SQL
